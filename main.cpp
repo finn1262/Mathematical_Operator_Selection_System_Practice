@@ -50,7 +50,7 @@ int main()
 
     else if (letter == 'c' || letter == 'C') {
 
-        multiplication = val1 - val2;
+        multiplication = val1 * val2;
 
         cout << "Answer is: " << val1 << "*" << val2 << "=" << multiplication << endl;
         cout << "--------------------------------------" << endl;
@@ -58,9 +58,9 @@ int main()
 
     else if (letter == 'd' || letter == 'D') {
 
-        division = val1 - val2;
+        division = val1 / val2;
 
-        cout << "Answer is: " << val1 << "*" << val2 << "=" << division << endl;
+        cout << "Answer is: " << val1 << "/" << val2 << "=" << division << endl;
         cout << "--------------------------------------" << endl;
     }
 
